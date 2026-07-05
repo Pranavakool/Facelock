@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+websockets
+sqlalchemy
+pydantic
+pydantic-settings
+pyjwt
+passlib[bcrypt]
+bcrypt
+opencv-python-headless
+numpy
+pillow
+openpyxl
+reportlab
+loguru
+python-multipart
+pytest
